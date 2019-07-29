@@ -1,0 +1,3 @@
+If broadexec detects it is being run for the first time it runs easy installer. Just follow directions or use default values. You only need to specify default username and path to your ssh key. 
+
+After installation "#already installed" is written into conf/broadexec.conf so next time installer will not be running. If you want to skip install on the first run just execute`echo '#already installed' >> conf/broadexec.conf`from broadexec directory.
