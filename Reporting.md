@@ -1,0 +1,1 @@
+Note: Report cleanup is not being run in case report path is not defined in config file!
