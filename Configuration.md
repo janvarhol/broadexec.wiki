@@ -6,5 +6,5 @@ Personal config can be found in conf/broadexec.conf. Template with all the actua
 
 # Defaults
 
-You don't need to configure anything. Installation should configure the most basic values for you. The rest have sensible default values. Only BRDEXEC_USER value is crucial to run broadexec (but should be set during installation).
+You don't need to configure anything. Installation should configure the most basic values for you. The rest have sensible default values. Only BRDEXEC_USER value is crucial to run broadexec (but should be set during installation but can be overriden by -u parameter).
 
